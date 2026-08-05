@@ -1,4 +1,4 @@
-# 🧠 Using Graph Neural Networks (GNN)
+# 🧠 Deepfake Video Detection Using Graph Neural Networks (GNN)
 
 Deepfake videos pose a growing threat by enabling realistic yet fake manipulations of faces.  
 Traditional CNN/RNN-based detection models struggle to capture subtle geometric inconsistencies in facial movements and landmark relationships.
