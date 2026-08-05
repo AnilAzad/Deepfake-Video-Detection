@@ -1,0 +1,10 @@
+torch>=1.10
+torchvision
+opencv-python
+mediapipe
+numpy
+pandas
+scikit-learn
+tqdm
+streamlit
+matplotlib
